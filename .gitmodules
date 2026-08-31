@@ -1,0 +1,6 @@
+[submodule "NeuroStrike"]
+	path = NeuroStrike
+	url = https://github.com/wu-lichao/NeuroStrike-Neuron-Level-Attacks-on-Aligned-LLMs.git
+[submodule "Fast-dLLM"]
+	path = Fast-dLLM
+	url = https://github.com/NVlabs/Fast-dLLM.git
